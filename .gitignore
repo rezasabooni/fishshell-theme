@@ -1,0 +1,28 @@
+# Private development — do not publish to GitHub
+# Keep local shell/config secrets and editor artifacts out of any future push.
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Fish shell state / history
+fish_history
+*.fish_history
+
+# Private / local configuration overrides (never publish)
+*.local.fish
+config.local.fish
+.local.env
+.env
+secrets/
+
+# Results working drafts
+results/*.draft.md
