@@ -1,6 +1,3 @@
-# Private development — do not publish to GitHub
-# Keep local shell/config secrets and editor artifacts out of any future push.
-
 # Operating system
 .DS_Store
 Thumbs.db
@@ -13,16 +10,16 @@ desktop.ini
 *.swo
 *~
 
-# Fish shell state / history
+# Fish shell state and personal config
 fish_history
 *.fish_history
-
-# Private / local configuration overrides (never publish)
-*.local.fish
+config.fish
 config.local.fish
+*.local.fish
 .local.env
 .env
 secrets/
 
-# Results working drafts
-results/*.draft.md
+# Other personal artifacts
+*.local
+*.secret
