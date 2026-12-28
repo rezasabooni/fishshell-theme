@@ -11,16 +11,21 @@ It has four contrast levels: soft, medium, hard, and hardest.
 
 ## Install
 
-There are two ways to install this theme.
+There are three ways to install this theme.
 
-### Method 1: Use the install script
+### Method 1: Use the install script (recommended)
 
-Run the install script with this command:
+Run the install script:
+
+    ./install.sh
+
+This checks that Fish is installed, copies the theme file to your Fish
+functions folder, and tells you what to add to your `config.fish`.
+It does not change any other part of your system.
+
+You need Bash to run `install.sh`. If you prefer Fish, use:
 
     fish install.fish
-
-This copies the theme file to your Fish functions folder.
-It does not change any other part of your system.
 
 ### Method 2: Copy the file by hand
 
@@ -63,8 +68,8 @@ This gives color to the ls command output.
 ## Files in this project
 
 - `theme_gruvbox.fish` — the main theme file
-- `install.fish` — the install script
-- `fish_frozen_theme.fish` — Fish 4.3 frozen theme variables
+- `install.fish` — the install script (Fish)
+- `install.sh` — the install script (Bash)
 - `LICENSE` — MIT license
 
 ## License
