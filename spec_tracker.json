@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0.0",
+  "project_id": "fish-gruvbox-theme",
+  "run_id": "spec-20261228T1235Z",
+  "created_at": "2026-12-28T12:35:00Z",
+  "updated_at": "2026-12-28T12:35:00Z",
+  "items": [
+    {
+      "id": "T-001",
+      "description": "Verify no Claude/Anthropic references exist in repo",
+      "status": "done",
+      "evidence": "grep -rniE claude|anthropic across repo excluding .git returned no matches; nothing to remove",
+      "timestamp": "2026-12-28T12:35:00Z"
+    },
+    {
+      "id": "T-002",
+      "description": "Change default mode from light to dark in theme_gruvbox.fish",
+      "status": "done",
+      "evidence": "line 4 now reads `set -l mode 'dark'`; commit 35f5b75",
+      "timestamp": "2026-12-28T12:35:00Z"
+    },
+    {
+      "id": "T-003",
+      "description": "Change default contrast from medium to hardest in theme_gruvbox.fish",
+      "status": "done",
+      "evidence": "line 9 now reads `set -l contrast 'hardest'`; commit 35f5b75",
+      "timestamp": "2026-12-28T12:35:00Z"
+    },
+    {
+      "id": "T-004",
+      "description": "Update README.md default examples to reflect dark hardest",
+      "status": "done",
+      "evidence": "README default example now shows `theme_gruvbox  # dark mode, hardest contrast (default)`; commit 35f5b75",
+      "timestamp": "2026-12-28T12:35:00Z"
+    },
+    {
+      "id": "T-005",
+      "description": "Run test.sh to verify theme passes all tests",
+      "status": "done",
+      "evidence": "./test.sh -> Results: 10 passed, 0 failed; exit code 0",
+      "timestamp": "2026-12-28T12:35:00Z"
+    },
+    {
+      "id": "T-006",
+      "description": "Commit changes to local main",
+      "status": "done",
+      "evidence": "commit 35f5b75 Set default theme to dark hardest; working tree clean",
+      "timestamp": "2026-12-28T12:35:00Z"
+    },
+    {
+      "id": "T-007",
+      "description": "Push to GitHub main",
+      "status": "done",
+      "evidence": "git push origin main -> 0a2868a..35f5b75 main -> main; remote updated at https://github.com/rezasabooni/fish-gruvbox-theme",
+      "timestamp": "2026-12-28T12:35:00Z"
+    },
+    {
+      "id": "T-008",
+      "description": "Write spec_tracker.json and handoff summary",
+      "status": "done",
+      "evidence": "spec_tracker.json written at /home/reza/Projects/fish-gruvbox-theme/spec_tracker.json",
+      "timestamp": "2026-12-28T12:35:00Z"
+    }
+  ],
+  "summary": {"total": 8, "done": 8, "not-done": 0, "in-progress": 0, "blocked": 0}
+}
