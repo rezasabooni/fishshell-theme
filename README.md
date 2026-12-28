@@ -1,17 +1,16 @@
 # fish-gruvbox-theme
 
-A Gruvbox color theme for the Fish shell.
+A Gruvbox color theme for the Fish shell — dark mode, hardest contrast only.
 
 ## About
 
 This theme sets the Fish shell to the Gruvbox color scheme.
 Gruvbox is a warm color palette for terminals.
-It works with light and dark backgrounds.
-It has four contrast levels: soft, medium, hard, and hardest.
+This theme uses dark mode with hardest contrast only.
 
 ## Install
 
-There are three ways to install this theme.
+There are two ways to install this theme.
 
 ### Method 1: Use the install script (recommended)
 
@@ -41,33 +40,23 @@ You can copy it with this command:
 
 After install, add this line to your `~/.config/fish/config.fish`:
 
-    theme_gruvbox dark hardest
+    theme_gruvbox
 
-Or run it once in a shell to see the result.
+Or run it once in a shell to see the result:
 
-## Theme options
+    fish -c 'theme_gruvbox'
 
-The theme takes two inputs.
-The first input is the mode: light or dark.
-The second input is the contrast: soft, medium, hard, or hardest.
-
-Examples:
-
-    theme_gruvbox              # dark mode, hardest contrast (default)
-    theme_gruvbox dark         # dark mode, hardest contrast
-    theme_gruvbox light hard   # light mode, hard contrast
-    theme_gruvbox dark hardest # dark mode, hardest contrast
+The theme applies dark mode with hardest contrast. No arguments are needed.
 
 ## How it works
 
 The theme sets the shell color palette using terminal escape codes.
 It sends 24-bit RGB values to the terminal.
-It also sets the LS_COLORS variable when you use hardest contrast.
-This gives color to the ls command output.
+It also sets the LS_COLORS variable so the `ls` command output is colored.
 
 ## Files in this project
 
-- `theme_gruvbox.fish` — the main theme file
+- `theme_gruvbox.fish` — the main theme file (dark, hardest contrast)
 - `install.fish` — the install script (Fish)
 - `install.sh` — the install script (Bash)
 - `LICENSE` — MIT license

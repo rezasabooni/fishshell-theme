@@ -1,48 +1,10 @@
 #!/usr/bin/fish
 
-function theme_gruvbox --description 'Apply gruvbox theme'
-    set -l mode 'dark'
-    if test (count $argv) -gt 0
-        set mode $argv[1]
-    end
-
-    set -l contrast 'hardest'
-    if test (count $argv) -gt 1
-        set contrast $argv[2]
-    end
-
-    switch $contrast
-        case 'soft'
-        case 'medium'
-        case 'hard'
-        case 'hardest'
-        case '*'
-            set_color $fish_color_error
-            echo 'Unknown contrast, choose soft medium hard or hardest'
-            set_color $fish_color_normal
-            return 1
-    end
-
-    switch $mode
-        case 'light'
-            __theme_gruvbox_base
-            __theme_gruvbox_light
-        case 'dark'
-            __theme_gruvbox_base
-            __theme_gruvbox_dark
-        case '*'
-            set_color $fish_color_error
-            echo 'Unknown mode, choose light or dark'
-            set_color $fish_color_normal
-            return 1
-    end
-
+function theme_gruvbox --description 'Apply gruvbox theme (dark, hardest contrast)'
+    __theme_gruvbox_base
+    __theme_gruvbox_dark_hardest
     __theme_gruvbox_palette
-
-    if test "$contrast" = "hardest"
-        __theme_gruvbox_hardest_ls_colors
-    end
-
+    __theme_gruvbox_hardest_ls_colors
     return 0
 end
 
@@ -55,41 +17,8 @@ function __theme_gruvbox_base
     __printf_color 6 '68/9d/6a'
 end
 
-function __theme_gruvbox_light
-    set -l bg 'fb/f1/c7'
-    switch $contrast
-        case 'soft'
-            set bg 'f2/e5/bc'
-        case 'hard'
-            set bg 'f9/f5/d7'
-    end
-    command printf "\033]11;rgb:$bg\007"
-
-    set -l fg '3c/38/36'
-    command printf "\033]10;rgb:$fg\007"
-
-    __printf_color 0 $bg
-    __printf_color 7 '7c/6f/64'
-    __printf_color 8 '92/83/74'
-    __printf_color 9 '9d/00/06'
-    __printf_color 10 '79/74/0e'
-    __printf_color 11 'b5/76/14'
-    __printf_color 12 '07/66/78'
-    __printf_color 13 '8f/3f/71'
-    __printf_color 14 '42/7b/58'
-    __printf_color 15 $fg
-end
-
-function __theme_gruvbox_dark
-    set -l bg '28/28/28'
-    switch $contrast
-        case 'soft'
-            set bg '32/30/2f'
-        case 'hard'
-            set bg '1d/20/21'
-        case 'hardest'
-            set bg '00/00/00'
-    end
+function __theme_gruvbox_dark_hardest
+    set -l bg '00/00/00'
     command printf "\033]11;rgb:$bg\007"
 
     set -l fg 'eb/db/b2'

@@ -25,7 +25,7 @@ else
     exit 1
 fi
 
-FUNCS="theme_gruvbox __theme_gruvbox_base __theme_gruvbox_light __theme_gruvbox_dark __theme_gruvbox_palette __printf_color __theme_gruvbox_hardest_ls_colors"
+FUNCS="theme_gruvbox __theme_gruvbox_base __theme_gruvbox_dark_hardest __theme_gruvbox_palette __printf_color __theme_gruvbox_hardest_ls_colors"
 
 for fn in $FUNCS; do
     grep -q "^function $fn" "$THEME"
