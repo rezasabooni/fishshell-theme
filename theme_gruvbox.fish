@@ -1,12 +1,12 @@
 #!/usr/bin/fish
 
 function theme_gruvbox --description 'Apply gruvbox theme'
-    set -l mode 'light'
+    set -l mode 'dark'
     if test (count $argv) -gt 0
         set mode $argv[1]
     end
 
-    set -l contrast 'medium'
+    set -l contrast 'hardest'
     if test (count $argv) -gt 1
         set contrast $argv[2]
     end

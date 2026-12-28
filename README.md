@@ -53,8 +53,8 @@ The second input is the contrast: soft, medium, hard, or hardest.
 
 Examples:
 
-    theme_gruvbox              # light mode, medium contrast
-    theme_gruvbox dark         # dark mode, medium contrast
+    theme_gruvbox              # dark mode, hardest contrast (default)
+    theme_gruvbox dark         # dark mode, hardest contrast
     theme_gruvbox light hard   # light mode, hard contrast
     theme_gruvbox dark hardest # dark mode, hardest contrast
 
