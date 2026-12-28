@@ -8,6 +8,26 @@ This theme sets the Fish shell to the Gruvbox color scheme.
 Gruvbox is a warm color palette for terminals.
 This theme uses dark mode with hardest contrast only.
 
+### Changes from original Gruvbox
+
+Original Gruvbox settings:
+
+| Setting | Original Dark | Original Hardest |
+|---------|---------------|------------------|
+| Background | `#282828` | `#000000` |
+| Foreground | `#ebdbb2` | `#ebdbb2` |
+
+Changes made to reach hardest:
+
+| Setting | Original | This theme |
+|---------|----------|------------|
+| Mode | light / dark | dark only |
+| Contrast | soft / medium / hard / hardest | hardest only |
+| Arguments | required | none |
+
+Source: original Gruvbox palette (morhetz) and hermes-gruvbox-theme skins.
+
+
 ## Install
 
 There are two ways to install this theme.
