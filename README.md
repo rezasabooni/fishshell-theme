@@ -6,7 +6,11 @@ A Gruvbox color theme for the Fish shell.
 
 This theme sets the Fish shell to the Gruvbox color scheme.
 Gruvbox is a warm color palette for terminals.
+It works well on dark backgrounds.
 This theme uses dark mode with hardest contrast only.
+It sets pure black background and clear foreground colors.
+It also colors the output of the ls command using LS_COLORS.
+No arguments are needed — run it and it applies instantly.
 
 ## Install
 
