@@ -31,7 +31,7 @@
 
     <!-- Prompt and command -->
     <text x="0" y="24" class="prompt">user@host:~$ </text>
-    <text x="125" y="24" class="command">ls --color=auto</text>
+    <text x="108" y="24" class="command">ls --color=auto</text>
 
     <!-- Total line -->
     <text x="0" y="46" class="output">total 48</text>
@@ -52,7 +52,7 @@
 
     <!-- New prompt -->
     <text x="0" y="332" class="prompt">user@host:~$ </text>
-    <text x="125" y="332" class="command">_</text>
+    <text x="108" y="332" class="command">_</text>
 
   </g>
 </svg>
