@@ -1,4 +1,4 @@
-# fish-gruvbox-theme
+# fishshell-theme
 
 A Gruvbox color theme for the Fish shell.
 
@@ -101,3 +101,7 @@ scripts are green, and media files are orange.
 ## License
 
 MIT License. See the LICENSE file for details.
+
+## Author
+
+Reza Sabooni — https://github.com/rezasabooni
