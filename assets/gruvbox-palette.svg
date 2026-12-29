@@ -1,4 +1,4 @@
-<svg width="700" height="520" xmlns="http://www.w3.org/2000/svg">
+<svg width="950" height="540" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <style>
       .title { font-family: sans-serif; font-size: 20px; font-weight: bold; fill: #ebdbb2; }
@@ -12,109 +12,109 @@
   <rect width="100%" height="100%" fill="#000000"/>
 
   <!-- Title -->
-  <text x="350" y="40" class="title" text-anchor="middle">Gruvbox Dark — Hardest Contrast</text>
-  <text x="350" y="60" class="subtitle" text-anchor="middle">Pure black background · EBDBB2 foreground</text>
+  <text x="445" y="45" class="title" text-anchor="middle">Gruvbox Dark — Hardest Contrast</text>
+  <text x="445" y="65" class="subtitle" text-anchor="middle">Pure black background · EBDBB2 foreground</text>
 
-  <!-- Color blocks grid: 35px margin, 130px block width, 20px gap -->
-  <g transform="translate(35, 90)">
+  <!-- Color blocks grid: 40px margins, 20px gaps -->
+  <g transform="translate(40, 95)">
     <!-- Row 1: ANSI colors 1-6 -->
-    <rect x="0"   y="0"  width="110" height="70" fill="#cc241d"/>
-    <text x="55" y="90" class="color-label">Red</text>
-    <text x="55" y="105" class="hex-label">#cc241d</text>
+    <rect x="0"   y="0"  width="120" height="70" fill="#cc241d"/>
+    <text x="60" y="95" class="color-label">Red</text>
+    <text x="60" y="110" class="hex-label">#cc241d</text>
 
-    <rect x="140" y="0" width="110" height="70" fill="#98971a"/>
-    <text x="195" y="90" class="color-label">Green</text>
-    <text x="195" y="105" class="hex-label">#98971a</text>
+    <rect x="150" y="0" width="120" height="70" fill="#98971a"/>
+    <text x="210" y="95" class="color-label">Green</text>
+    <text x="210" y="110" class="hex-label">#98971a</text>
 
-    <rect x="280" y="0" width="110" height="70" fill="#d79921"/>
-    <text x="335" y="90" class="color-label">Yellow</text>
-    <text x="335" y="105" class="hex-label">#d79921</text>
+    <rect x="300" y="0" width="120" height="70" fill="#d79921"/>
+    <text x="360" y="95" class="color-label">Yellow</text>
+    <text x="360" y="110" class="hex-label">#d79921</text>
 
-    <rect x="420" y="0" width="110" height="70" fill="#458588"/>
-    <text x="475" y="90" class="color-label">Blue</text>
-    <text x="475" y="105" class="hex-label">#458588</text>
+    <rect x="450" y="0" width="120" height="70" fill="#458588"/>
+    <text x="510" y="95" class="color-label">Blue</text>
+    <text x="510" y="110" class="hex-label">#458588</text>
 
-    <rect x="560" y="0" width="110" height="70" fill="#b16286"/>
-    <text x="615" y="90" class="color-label">Magenta</text>
-    <text x="615" y="105" class="hex-label">#b16286</text>
+    <rect x="600" y="0" width="120" height="70" fill="#b16286"/>
+    <text x="660" y="95" class="color-label">Magenta</text>
+    <text x="660" y="110" class="hex-label">#b16286</text>
 
-    <rect x="700" y="0" width="110" height="70" fill="#689d6a"/>
-    <text x="755" y="90" class="color-label">Cyan</text>
-    <text x="755" y="105" class="hex-label">#689d6a</text>
+    <rect x="750" y="0" width="120" height="70" fill="#689d6a"/>
+    <text x="810" y="95" class="color-label">Cyan</text>
+    <text x="810" y="110" class="hex-label">#689d6a</text>
 
     <!-- Row 2: ANSI colors 7-15 -->
-    <rect x="0"   y="110" width="110" height="70" fill="#a89984"/>
-    <text x="55" y="200" class="color-label">Light Gray</text>
-    <text x="55" y="215" class="hex-label">#a89984</text>
+    <rect x="0"   y="100" width="120" height="70" fill="#a89984"/>
+    <text x="60" y="195" class="color-label">Light Gray</text>
+    <text x="60" y="210" class="hex-label">#a89984</text>
 
-    <rect x="140" y="110" width="110" height="70" fill="#928374"/>
-    <text x="195" y="200" class="color-label">Dark Gray</text>
-    <text x="195" y="215" class="hex-label">#928374</text>
+    <rect x="150" y="100" width="120" height="70" fill="#928374"/>
+    <text x="210" y="195" class="color-label">Dark Gray</text>
+    <text x="210" y="210" class="hex-label">#928374</text>
 
-    <rect x="280" y="110" width="110" height="70" fill="#fb4934"/>
-    <text x="335" y="200" class="color-label">Bright Red</text>
-    <text x="335" y="215" class="hex-label">#fb4934</text>
+    <rect x="300" y="100" width="120" height="70" fill="#fb4934"/>
+    <text x="360" y="195" class="color-label">Bright Red</text>
+    <text x="360" y="210" class="hex-label">#fb4934</text>
 
-    <rect x="420" y="110" width="110" height="70" fill="#b8bb26"/>
-    <text x="475" y="200" class="color-label">Bright Green</text>
-    <text x="475" y="215" class="hex-label">#b8bb26</text>
+    <rect x="450" y="100" width="120" height="70" fill="#b8bb26"/>
+    <text x="510" y="195" class="color-label">Bright Green</text>
+    <text x="510" y="210" class="hex-label">#b8bb26</text>
 
-    <rect x="560" y="110" width="110" height="70" fill="#fabd2f"/>
-    <text x="615" y="200" class="color-label">Bright Yellow</text>
-    <text x="615" y="215" class="hex-label">#fabd2f</text>
+    <rect x="600" y="100" width="120" height="70" fill="#fabd2f"/>
+    <text x="660" y="195" class="color-label">Bright Yellow</text>
+    <text x="660" y="210" class="hex-label">#fabd2f</text>
 
-    <rect x="700" y="110" width="110" height="70" fill="#83a598"/>
-    <text x="755" y="200" class="color-label">Bright Blue</text>
-    <text x="755" y="215" class="hex-label">#83a598</text>
+    <rect x="750" y="100" width="120" height="70" fill="#83a598"/>
+    <text x="810" y="195" class="color-label">Bright Blue</text>
+    <text x="810" y="210" class="hex-label">#83a598</text>
 
     <!-- Row 3: Background, Foreground, and extras -->
-    <rect x="0"   y="220" width="110" height="70" fill="#000000" stroke="#a89984" stroke-width="1"/>
-    <text x="55" y="310" class="color-label">Background</text>
-    <text x="55" y="325" class="hex-label">#000000</text>
+    <rect x="0"   y="200" width="120" height="70" fill="#000000" stroke="#a89984" stroke-width="1"/>
+    <text x="60" y="290" class="color-label">Background</text>
+    <text x="60" y="305" class="hex-label">#000000</text>
 
-    <rect x="140" y="220" width="110" height="70" fill="#ebdbb2"/>
-    <text x="195" y="310" class="color-label">Foreground</text>
-    <text x="195" y="325" class="hex-label">#ebdbb2</text>
+    <rect x="150" y="200" width="120" height="70" fill="#ebdbb2"/>
+    <text x="210" y="290" class="color-label">Foreground</text>
+    <text x="210" y="305" class="hex-label">#ebdbb2</text>
 
-    <rect x="280" y="220" width="110" height="70" fill="#fe8019"/>
-    <text x="335" y="310" class="color-label">Orange</text>
-    <text x="335" y="325" class="hex-label">#fe8019</text>
+    <rect x="300" y="200" width="120" height="70" fill="#fe8019"/>
+    <text x="360" y="290" class="color-label">Orange</text>
+    <text x="360" y="305" class="hex-label">#fe8019</text>
 
-    <rect x="420" y="220" width="110" height="70" fill="#d3869b"/>
-    <text x="475" y="310" class="color-label">Purple</text>
-    <text x="475" y="325" class="hex-label">#d3869b</text>
+    <rect x="450" y="200" width="120" height="70" fill="#d3869b"/>
+    <text x="510" y="290" class="color-label">Purple</text>
+    <text x="510" y="305" class="hex-label">#d3869b</text>
 
-    <rect x="560" y="220" width="110" height="70" fill="#8ec07c"/>
-    <text x="615" y="310" class="color-label">Aqua</text>
-    <text x="615" y="325" class="hex-label">#8ec07c</text>
+    <rect x="600" y="200" width="120" height="70" fill="#8ec07c"/>
+    <text x="660" y="290" class="color-label">Aqua</text>
+    <text x="660" y="305" class="hex-label">#8ec07c</text>
 
-    <rect x="700" y="220" width="110" height="70" fill="#32302f"/>
-    <text x="755" y="310" class="color-label">Faded Black</text>
-    <text x="755" y="325" class="hex-label">#32302f</text>
+    <rect x="750" y="200" width="120" height="70" fill="#32302f"/>
+    <text x="810" y="290" class="color-label">Faded Black</text>
+    <text x="810" y="305" class="hex-label">#32302f</text>
 
     <!-- Row 4: Grayscale -->
-    <rect x="0"   y="330" width="110" height="70" fill="#1d2021"/>
-    <text x="55" y="420" class="color-label">Hard</text>
-    <text x="55" y="435" class="hex-label">#1d2021</text>
+    <rect x="0"   y="300" width="120" height="70" fill="#1d2021"/>
+    <text x="60" y="390" class="color-label">Hard</text>
+    <text x="60" y="405" class="hex-label">#1d2021</text>
 
-    <rect x="140" y="330" width="110" height="70" fill="#282828"/>
-    <text x="195" y="420" class="color-label">Normal</text>
-    <text x="195" y="435" class="hex-label">#282828</text>
+    <rect x="150" y="300" width="120" height="70" fill="#282828"/>
+    <text x="210" y="390" class="color-label">Normal</text>
+    <text x="210" y="405" class="hex-label">#282828</text>
 
-    <rect x="280" y="330" width="110" height="70" fill="#3c3836"/>
-    <text x="335" y="420" class="color-label">Soft</text>
-    <text x="335" y="435" class="hex-label">#3c3836</text>
+    <rect x="300" y="300" width="120" height="70" fill="#3c3836"/>
+    <text x="360" y="390" class="color-label">Soft</text>
+    <text x="360" y="405" class="hex-label">#3c3836</text>
 
-    <rect x="420" y="330" width="110" height="70" fill="#504945"/>
-    <text x="475" y="420" class="color-label">Gray</text>
-    <text x="475" y="435" class="hex-label">#504945</text>
+    <rect x="450" y="300" width="120" height="70" fill="#504945"/>
+    <text x="510" y="390" class="color-label">Gray</text>
+    <text x="510" y="405" class="hex-label">#504945</text>
 
-    <rect x="560" y="330" width="110" height="70" fill="#7c6f64"/>
-    <text x="615" y="420" class="color-label">Light Gray</text>
-    <text x="615" y="435" class="hex-label">#7c6f64</text>
+    <rect x="600" y="300" width="120" height="70" fill="#7c6f64"/>
+    <text x="660" y="390" class="color-label">Light Gray</text>
+    <text x="660" y="405" class="hex-label">#7c6f64</text>
 
-    <rect x="700" y="330" width="110" height="70" fill="#a89984"/>
-    <text x="755" y="420" class="color-label">Faded Gray</text>
-    <text x="755" y="435" class="hex-label">#a89984</text>
+    <rect x="750" y="300" width="120" height="70" fill="#a89984"/>
+    <text x="810" y="390" class="color-label">Faded Gray</text>
+    <text x="810" y="405" class="hex-label">#a89984</text>
   </g>
 </svg>
