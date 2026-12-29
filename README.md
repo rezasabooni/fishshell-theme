@@ -81,6 +81,15 @@ The theme uses the Gruvbox hardest dark palette.
 
 All 256 palette colors follow the original Gruvbox scheme by morhetz.
 
+## Terminal sample
+
+The theme applies colors to your terminal. Here is what `ls --color=auto` looks like:
+
+![Terminal sample — ls output](./assets/terminal-sample.svg)
+
+Files are colored by type: directories are blue, archives are red, images are magenta,
+scripts are green, and media files are orange.
+
 ## Files in this project
 
 - theme_gruvbox.fish — the main theme file (dark, hardest contrast)

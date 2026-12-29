@@ -1,0 +1,73 @@
+<svg width="640" height="420" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .terminal-bg { fill: #000000; }
+      .title-bar { fill: #1d2021; }
+      .title-text { font-family: monospace; font-size: 12px; fill: #ebdbb2; }
+      .prompt { font-family: monospace; font-size: 13px; fill: #fe8019; }
+      .command { font-family: monospace; font-size: 13px; fill: #8ec07c; }
+      .output { font-family: monospace; font-size: 13px; }
+      .dir { fill: #83a598; }
+      .file { fill: #ebdbb2; }
+      .archive { fill: #fb4934; }
+      .image { fill: #d3869b; }
+      .script { fill: #b8bb26; }
+      .media { fill: #fe8019; }
+      .exec { fill: #b8bb26; font-weight: bold; }
+      .link { fill: #b16286; }
+    </style>
+  </defs>
+
+  <!-- Terminal window background -->
+  <rect width="100%" height="100%" class="terminal-bg"/>
+
+  <!-- Title bar -->
+  <rect x="0" y="0" width="100%" height="28" class="title-bar"/>
+  <text x="15" y="19" class="title-text">gruvbox-fish-theme — fish</text>
+  <text x="560" y="19" class="title-text" text-anchor="end">▪ □ ×</text>
+
+  <!-- Terminal content area -->
+  <g transform="translate(15, 45)">
+    <!-- Prompt and command -->
+    <text x="0" y="22" class="prompt">rezasabooni@reza:~$ </text>
+    <text x="130" y="22" class="command">ls --color=auto</text>
+
+    <text x="0" y="42" class="output" fill="#a89984">total 48</text>
+
+    <!-- File listing rows -->
+    <text x="0" y="64">
+      <tspan class="dir">Documents/</tspan>
+      <tspan class="file">   Downloads/</tspan>
+      <tspan class="file">   Music/</tspan>
+      <tspan class="file">   Pictures/</tspan>
+      <tspan class="file">   Videos/</tspan>
+    </text>
+
+    <text x="0" y="86">
+      <tspan class="archive">archive.tar.gz</tspan>
+      <tspan class="image">   photo.jpg</tspan>
+      <tspan class="image">   logo.png</tspan>
+      <tspan class="file">   notes.txt</tspan>
+      <tspan class="script">   setup.sh</tspan>
+    </text>
+
+    <text x="0" y="108">
+      <tspan class="media">   song.mp3</tspan>
+      <tspan class="media">   video.mp4</tspan>
+      <tspan class="file">   README.md</tspan>
+      <tspan class="exec">   run.sh*</tspan>
+      <tspan class="link">   link_to_home -> /home</tspan>
+    </text>
+
+    <text x="0" y="130">
+      <tspan class="archive">backup.zip</tspan>
+      <tspan class="file">   todo.txt</tspan>
+      <tspan class="script">   deploy.sh</tspan>
+      <tspan class="image">   avatar.svg</tspan>
+    </text>
+
+    <!-- New prompt -->
+    <text x="0" y="154" class="prompt">rezasabooni@reza:~$ </text>
+    <text x="130" y="154" class="command">_</text>
+  </g>
+</svg>
