@@ -4,6 +4,8 @@ A Gruvbox color theme for the Fish shell.
 
 ## About
 
+Dark, high-contrast Gruvbox colors for your Fish shell.
+
 This theme sets the Fish shell to the Gruvbox color scheme.
 Gruvbox is a warm color palette for terminals.
 It works well on dark backgrounds.
@@ -57,6 +59,27 @@ The theme applies dark mode with hardest contrast. No arguments are needed.
 The theme sets the shell color palette using terminal escape codes.
 It sends 24-bit RGB values to the terminal.
 It also sets the LS_COLORS variable so the ls command output is colored.
+
+## Color settings
+
+The theme uses the Gruvbox hardest dark palette.
+
+| Color | Hex | Usage |
+|-------|-----|-------|
+| Background | `#000000` | Terminal background (pure black) |
+| Foreground | `#ebdb b2` | Terminal text |
+| Red | `#fb4934` | Errors, deleted text |
+| Green | `#b8bb26` | Added text, success |
+| Yellow | `#fabd2f` | Warnings, numbers |
+| Blue | `#83a598` | Keywords, statements |
+| Magenta | `#d3869b` | Functions, constants |
+| Cyan | `#8ec07c` | Strings, characters |
+| Orange | `#fe8019` | Numbers, special |
+| Gray | `#a89984` | Comments, inactive text |
+
+![Gruvbox Dark Hardest Palette](./assets/gruvbox-palette.svg)
+
+All 256 palette colors follow the original Gruvbox scheme by morhetz.
 
 ## Files in this project
 

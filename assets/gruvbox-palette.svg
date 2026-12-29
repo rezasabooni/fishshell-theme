@@ -1,0 +1,81 @@
+<svg width="600" height="400" xmlns="http://www.w3.org/2000/svg">
+  <rect width="100%" height="100%" fill="#000000"/>
+  <text x="300" y="40" text-anchor="middle" fill="#ebdb b2" font-family="sans-serif" font-size="20" font-weight="bold">Gruvbox Dark — Hardest Contrast</text>
+  <text x="300" y="65" text-anchor="middle" fill="#a89984" font-family="sans-serif" font-size="14">Pure black background · EBDBB2 foreground</text>
+
+  <!-- Row 1: ANSI 1-6 -->
+  <rect x="40" y="90" width="80" height="40" fill="#cc241d"/>
+  <text x="80" y="120" text-anchor="middle" fill="#ebdb b2" font-family="sans-serif" font-size="11">Red #cc241d</text>
+
+  <rect x="140" y="90" width="80" height="40" fill="#98971a"/>
+  <text x="180" y="120" text-anchor="middle" fill="#ebdb b2" font-family="sans-serif" font-size="11">Green #98971a</text>
+
+  <rect x="240" y="90" width="80" height="40" fill="#d79921"/>
+  <text x="280" y="120" text-anchor="middle" fill="#ebdb b2" font-family="sans-serif" font-size="11">Yellow #d79921</text>
+
+  <rect x="340" y="90" width="80" height="40" fill="#458588"/>
+  <text x="380" y="120" text-anchor="middle" fill="#ebdb b2" font-family="sans-serif" font-size="11">Blue #458588</text>
+
+  <rect x="440" y="90" width="80" height="40" fill="#b16286"/>
+  <text x="480" y="120" text-anchor="middle" fill="#ebdb b2" font-family="sans-serif" font-size="11">Magenta #b16286</text>
+
+  <rect x="520" y="90" width="80" height="40" fill="#689d6a"/>
+  <text x="560" y="120" text-anchor="middle" fill="#ebdb b2" font-family="sans-serif" font-size="11">Cyan #689d6a</text>
+
+  <!-- Row 2: ANSI 7-15 -->
+  <rect x="40" y="150" width="80" height="40" fill="#a89984"/>
+  <text x="80" y="180" text-anchor="middle" fill="#ebdb b2" font-family="sans-serif" font-size="11">Light Gray #a89984</text>
+
+  <rect x="140" y="150" width="80" height="40" fill="#928374"/>
+  <text x="180" y="180" text-anchor="middle" fill="#ebdb b2" font-family="sans-serif" font-size="11">Dark Gray #928374</text>
+
+  <rect x="240" y="150" width="80" height="40" fill="#fb4934"/>
+  <text x="280" y="180" text-anchor="middle" fill="#ebdb b2" font-family="sans-serif" font-size="11">Bright Red #fb4934</text>
+
+  <rect x="340" y="150" width="80" height="40" fill="#b8bb26"/>
+  <text x="380" y="180" text-anchor="middle" fill="#ebdb b2" font-family="sans-serif" font-size="11">Bright Green #b8bb26</text>
+
+  <rect x="440" y="150" width="80" height="40" fill="#fabd2f"/>
+  <text x="480" y="180" text-anchor="middle" fill="#ebdb b2" font-family="sans-serif" font-size="11">Bright Yellow #fabd2f</text>
+
+  <rect x="520" y="150" width="80" height="40" fill="#83a598"/>
+  <text x="560" y="180" text-anchor="middle" fill="#ebdb b2" font-family="sans-serif" font-size="11">Bright Blue #83a598</text>
+
+  <!-- Row 3: Background and Foreground -->
+  <rect x="40" y="210" width="80" height="40" fill="#000000" stroke="#a89984" stroke-width="1"/>
+  <text x="80" y="240" text-anchor="middle" fill="#ebdb b2" font-family="sans-serif" font-size="11">Background #000000</text>
+
+  <rect x="140" y="210" width="80" height="40" fill="#ebdb b2"/>
+  <text x="180" y="240" text-anchor="middle" fill="#000000" font-family="sans-serif" font-size="11">Foreground #ebdb b2</text>
+
+  <rect x="240" y="210" width="80" height="40" fill="#fe8019"/>
+  <text x="280" y="240" text-anchor="middle" fill="#ebdb b2" font-family="sans-serif" font-size="11">Orange #fe8019</text>
+
+  <rect x="340" y="210" width="80" height="40" fill="#d3869b"/>
+  <text x="380" y="240" text-anchor="middle" fill="#ebdb b2" font-family="sans-serif" font-size="11">Purple #d3869b</text>
+
+  <rect x="440" y="210" width="80" height="40" fill="#8ec07c"/>
+  <text x="480" y="240" text-anchor="middle" fill="#ebdb b2" font-family="sans-serif" font-size="11">Aqua #8ec07c</text>
+
+  <rect x="520" y="210" width="80" height="40" fill="#32302f"/>
+  <text x="560" y="240" text-anchor="middle" fill="#ebdb b2" font-family="sans-serif" font-size="11">Faded Black #32302f</text>
+
+  <!-- Row 4: Palette grays -->
+  <rect x="40" y="270" width="80" height="40" fill="#1d2021"/>
+  <text x="80" y="300" text-anchor="middle" fill="#ebdb b2" font-family="sans-serif" font-size="11">Hard #1d2021</text>
+
+  <rect x="140" y="270" width="80" height="40" fill="#282828"/>
+  <text x="180" y="300" text-anchor="middle" fill="#ebdb b2" font-family="sans-serif" font-size="11">Normal #282828</text>
+
+  <rect x="240" y="270" width="80" height="40" fill="#3c3836"/>
+  <text x="280" y="300" text-anchor="middle" fill="#ebdb b2" font-family="sans-serif" font-size="11">Soft #3c3836</text>
+
+  <rect x="340" y="270" width="80" height="40" fill="#504945"/>
+  <text x="380" y="300" text-anchor="middle" fill="#ebdb b2" font-family="sans-serif" font-size="11">Gray #504945</text>
+
+  <rect x="440" y="270" width="80" height="40" fill="#7c6f64"/>
+  <text x="480" y="300" text-anchor="middle" fill="#ebdb b2" font-family="sans-serif" font-size="11">Light Gray #7c6f64</text>
+
+  <rect x="520" y="270" width="80" height="40" fill="#a89984"/>
+  <text x="560" y="300" text-anchor="middle" fill="#ebdb b2" font-family="sans-serif" font-size="11">Faded Gray #a89984</text>
+</svg>
