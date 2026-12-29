@@ -1,22 +1,22 @@
-# Security Policy
+# Security
 
-## Supported Versions
+This is a fish shell color theme. It does not handle credentials, keys,
+network access, or user data. The attack surface is minimal.
 
-| Version | Supported          |
-| ------- | ------------------ |
-| 1.0.x   | :white_check_mark: |
-
-## Reporting a Vulnerability
-
-This is a Fish shell color theme. It does not handle credentials, keys, network
-access, or user data, so the attack surface is minimal.
+## Reporting a security issue
 
 If you find a security issue, open a public issue or contact the repository
 owner directly. Do not submit secrets, tokens, or keys in any issue or pull
 request.
 
-## Disclosure Policy
+## What we do not do
 
-We will acknowledge receipt within 7 business days and provide a fix or
-workaround timeline within 14 days. Public disclosure happens after a fix is
-released or after 90 days, whichever comes first.
+- We do not collect or store any user data.
+- We do not access the network.
+- We do not read or write any files outside your fish functions folder.
+- We do not store or transmit any tokens or keys.
+
+## Safe install
+
+The install script only copies one theme file to your fish functions folder.
+It does not change any other part of your system.

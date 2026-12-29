@@ -1,26 +1,27 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-THEME="theme_gruvbox.fish"
-DST="$HOME/.config/fish/functions/$THEME"
+THEME_FILE="theme_gruvbox.fish"
+INSTALL_DIR="$HOME/.config/fish/functions"
 
-if [ ! -f "$THEME" ]; then
-    echo "Error: $THEME not found in $(pwd)"
+if [ ! -f "$THEME_FILE" ]; then
+    echo "Error: $THEME_FILE not found in $(pwd)"
     exit 1
 fi
 
 if ! command -v fish >/dev/null 2>&1; then
-    echo "Error: fish shell is not installed. Install fish first, then re-run."
+    echo "Error: fish shell is not installed."
+    echo "Install fish first, then run this script again."
     exit 1
 fi
 
-mkdir -p "$HOME/.config/fish/functions"
-cp "$THEME" "$DST"
+mkdir -p "$INSTALL_DIR"
+cp "$THEME_FILE" "$INSTALL_DIR/$THEME_FILE"
 
-echo "Theme installed to $DST"
+echo "Theme installed to $INSTALL_DIR/$THEME_FILE"
 echo ""
-echo "Add the following line to ~/.config/fish/config.fish to use it:"
-echo "    theme_gruvbox dark hardest"
+echo "Add this line to ~/.config/fish/config.fish:"
+echo "    theme_gruvbox"
 echo ""
-echo "Or run it once in a shell to preview:"
-echo "    fish -c 'theme_gruvbox dark hardest'"
+echo "Or run it once to see the result:"
+echo "    fish -c 'theme_gruvbox'"
